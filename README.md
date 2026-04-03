@@ -53,4 +53,4 @@ Input:
 Age: 25
 Sex: Male
 Class: 3
-Output:
+Output:❌ Not Survived
